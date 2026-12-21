@@ -1,0 +1,21 @@
+# Example SysPulse configuration file.
+# Place at ./syspulse.toml or ~/.config/syspulse/config.toml
+
+[monitoring]
+# Sampling interval in milliseconds (minimum: 200, maximum: 60000)
+refresh_interval_ms = 1000
+# Historical retention window in seconds (10 to 86400)
+history_duration_seconds = 300
+# Maximum number of processes to keep in display/export snapshots
+max_processes = 100
+
+[display]
+show_colors = true
+show_statistics = true
+compact_mode = false
+
+[alerts]
+cpu_threshold = 85.0
+memory_threshold = 90.0
+disk_threshold = 90.0
+network_threshold_mbps = 100.0

@@ -1,0 +1,14 @@
+/Users/iamsparsh00321/Desktop/syspulse/target/debug/deps/serde-c692d1d88a3f4673.d: /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/iamsparsh00321/Desktop/syspulse/target/debug/build/serde-7cb570f72d19c60b/out/private.rs
+
+/Users/iamsparsh00321/Desktop/syspulse/target/debug/deps/libserde-c692d1d88a3f4673.rlib: /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/iamsparsh00321/Desktop/syspulse/target/debug/build/serde-7cb570f72d19c60b/out/private.rs
+
+/Users/iamsparsh00321/Desktop/syspulse/target/debug/deps/libserde-c692d1d88a3f4673.rmeta: /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/iamsparsh00321/Desktop/syspulse/target/debug/build/serde-7cb570f72d19c60b/out/private.rs
+
+/Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/Users/iamsparsh00321/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/Users/iamsparsh00321/Desktop/syspulse/target/debug/build/serde-7cb570f72d19c60b/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/iamsparsh00321/Desktop/syspulse/target/debug/build/serde-7cb570f72d19c60b/out
